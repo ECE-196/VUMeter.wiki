@@ -1,5 +1,3 @@
-# Submission
-
 1. Completed code (in `main.py`).
 1. Short video of VUMeter and enclosure in operation named `submission.*` placed in root of assignment repository. (Keep under 10MB)
 1. Updated changelog
