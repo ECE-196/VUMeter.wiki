@@ -4,7 +4,7 @@ For the VU meter, you will need to design and manufacture your own thoughtful en
 
 # Step 1 - Sketch by Hand
 
-Make a sketch of your PCB and enclosure
+Make a sketch of your PCB and Enclosure
 
 - Use either a paper and pencil or some drawing tool on a laptop or Ipad-like device
 - Measure your PCB using a ruler and/or caliper, and mark the measurements on your sketch
