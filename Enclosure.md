@@ -8,7 +8,7 @@ Make a sketch of your PCB and Enclosure
 
 - Use either a paper and pencil or some drawing tool on a laptop or Ipad-like device
 - Measure your PCB using a ruler and/or caliper, and mark the measurements on your sketch
-- Sketch, even roughly, your enclosure idea and mark some of the primary measurements (these can change later)
+- Sketch, your enclosure idea and mark some of the primary dimensions
 
 # Step 2 - CAD - Computer Aided Design
 
@@ -19,7 +19,7 @@ Translate your sketch to a CAD file
 
 # Step 3 - Save Files and Submit
 
-- Save your CAD file(s) as either .sldprt, .iges, or .step files.
+- Save your CAD file(s) as a .step file.
 - Take Screen Shots (or export improved renderings) of your CAD
 - Submit onto Canvas
 
