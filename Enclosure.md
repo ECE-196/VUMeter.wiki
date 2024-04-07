@@ -18,6 +18,10 @@ Translate your sketch to a CAD file
 - You may use any CAD software, but we highly recommend the use of [Onshape](https://onshape.com), [SolidWorks](https://solidWorks.com), or [Fusion360](https://www.autodesk.com/products/fusion-360/).
 - When creating your CAD file, consider how to improve 3D printability and consider tolerance
 
+The CAD Files for the board are available in OnShape: https://cad.onshape.com/documents/caf5c815b9984f0cb1f1307f/w/b068f4dcfc1fd8134e540bdd/e/b74d3986706152d5b7be94e5?renderMode=0&uiState=6611fbb01af36f3f15327758
+
+![Dev board + VU Meter](https://github.com/ECE-196/VUMeter/assets/72902803/464a5a8e-d795-44b9-81ec-66dcf62d104e)
+
 ## Step 3 - Save Files and Submit
 
 - Save your CAD file(s) as a .step file.
